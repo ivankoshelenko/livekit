@@ -182,7 +182,10 @@ async def entrypoint(ctx: JobContext):
         ),
         # avatar=avatar
     )
-
+    await session.say(
+        "Здравствуйте! Я виртуальный помощник регистратуры Стоматологической поликлиники Первоуральска. Чем я могу вам помочь?",
+        allow_interruptions=False,
+    )
     # Join the room and connect to the user
     await ctx.connect()
 
